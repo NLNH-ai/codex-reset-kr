@@ -175,7 +175,7 @@ main { padding-top: 32px; }
   position: absolute;
   inset: 0 0 0 34%;
   z-index: -1;
-  background: url("./assets/seoul-day.png") right bottom / 100% 100% no-repeat;
+  background: url("./assets/seoul-day.webp") right bottom / 100% 100% no-repeat;
   mask-image: linear-gradient(to right, transparent 0%, #0003 12%, #000e 37%, #000 52%);
 }
 .hero-copy { padding: 35px 0 34px 46px; }
@@ -202,7 +202,7 @@ main { padding-top: 32px; }
 .last-date button::before { content: ""; height: 14px; width: 1px; background: #c8d6e9; margin-right: 12px; }
 .last-date button .icon, .external .icon, footer .icon { width: 16px; height: 16px; }
 [data-theme="dark"] .hero { background: linear-gradient(110deg, #101e3f, #09163c 47%, #050e2d); color: #f4f8ff; }
-[data-theme="dark"] .landscape { background-image: url("./assets/seoul-night.png"); }
+[data-theme="dark"] .landscape { background-image: url("./assets/seoul-night.webp"); }
 [data-theme="dark"] .last-date { color: #c0cfe8; }
 [data-theme="dark"] .last-date button { color: #8bbcff; }
 [data-theme="dark"] .last-date button::before { background: #46567a; }

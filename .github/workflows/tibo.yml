@@ -1,7 +1,7 @@
 name: Tibo reset translation
 on:
   schedule:
-    - cron: '2-59/5 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
     inputs:
       test_ai:
@@ -26,7 +26,10 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             .github
-            latest.json
+            /*.json
+            /*.html
+            /*.xml
+            /*.txt
           sparse-checkout-cone-mode: false
       - name: Check public feeds
         run: node .github/tibo.mjs check
@@ -39,17 +42,19 @@ jobs:
       - name: Translate new post
         if: hashFiles('pending.json') != ''
         run: node .github/tibo.mjs translate
-      - name: Save only the translated record and rebuild Pages
-        if: hashFiles('pending.json') != ''
+      - name: Render verified reset history and translated announcement
+        run: node .github/tibo.mjs render
+      - name: Publish changed pages and feeds together
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          path="repos/$GITHUB_REPOSITORY/contents/latest.json"
-          args=()
-          if git cat-file -e HEAD:latest.json 2>/dev/null; then
-            args=(-f "sha=$(git rev-parse HEAD:latest.json)")
+          git add -- latest.json index.html history.html faq.html feed.xml resets.json sitemap.xml sitemap-index.xml sitemap.txt robots.txt llms.txt
+          if git diff --cached --quiet; then
+            echo "No search content changed"
+            exit 0
           fi
-          gh api -X PUT "$path" -f message="Update latest Korean reset post" \
-            -f "content=$(base64 -w0 latest.json)" "${args[@]}" --silent
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh verified reset pages and feeds"
+          gh auth setup-git
+          git push origin HEAD:main
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent

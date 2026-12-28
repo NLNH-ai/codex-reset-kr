@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Codex Reset KR</title><link>https://nlnh-ai.github.io/codex-reset-kr/</link>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Codex Reset KR</title><link>https://nlnh-ai.github.io/codex-reset-kr/</link>
+<atom:link href="https://nlnh-ai.github.io/codex-reset-kr/feed.xml" rel="self" type="application/rss+xml"/>
 <description>코덱스 특별 리셋 공지와 관측 기록</description><language>ko</language>
 <item>
   <title>2026년 12월 28일 (월) 09:04 KST · 일반 리셋</title>
