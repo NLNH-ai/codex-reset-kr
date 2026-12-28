@@ -17,7 +17,7 @@ function valid(item) {
   return typeof item?.post === "string" && /^\d{15,22}$/.test(item.post) && typeof item.text === "string" && item.text.trim() && item.text.length <= 5e3 && clock(item) > 0 && clock(item) <= Date.now() + 6e4;
 }
 async function json(request, url, headers = {}) {
-  const result = await request(url, { headers, credentials: "omit", cache: "no-store", signal: AbortSignal.timeout(8e3), redirect: "error" });
+  const result = await request(url, { headers, credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store", signal: AbortSignal.timeout(8e3), redirect: "error" });
   if (!result.ok) throw new Error("\uAC8C\uC2DC\uBB3C \uC870\uD68C \uC2E4\uD328");
   return result.json();
 }
