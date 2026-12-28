@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fc">
-  <title>Codex 리셋 기록과 평균 주기 | 일반·적립 리셋 이력</title>
-  <meta name="description" content="코덱스 특별 리셋을 날짜와 유형별로 찾아보세요. 한국 시간 기준 리셋 간격, 일반 리셋과 적립 리셋 횟수, 관측 기록과 원문을 제공합니다.">
+  <title>코덱스 리셋 기록과 평균 간격 | Codex Reset KR</title>
+  <meta name="description" content="지난 Codex 리셋은 며칠 간격으로 일어났을까요? 일반·적립 리셋을 날짜별로 찾아보고 한국 시간 기준 공지 시각과 관측 기록, 원문을 비교하세요.">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <script defer src="./visits.js"></script>
   <link rel="canonical" href="https://nlnh-ai.github.io/codex-reset-kr/history.html">
@@ -14,11 +14,11 @@
   <meta property="og:locale" content="ko_KR">
   <meta property="og:site_name" content="Codex Reset KR">
   <meta property="og:url" content="https://nlnh-ai.github.io/codex-reset-kr/history.html">
-  <meta property="og:title" content="Codex 리셋 기록과 평균 주기 | 일반·적립 리셋 이력">
-  <meta property="og:description" content="코덱스 특별 리셋을 날짜와 유형별로 찾아보세요. 한국 시간 기준 리셋 간격, 일반 리셋과 적립 리셋 횟수, 관측 기록과 원문을 제공합니다.">
+  <meta property="og:title" content="코덱스 리셋 기록과 평균 간격 | Codex Reset KR">
+  <meta property="og:description" content="지난 Codex 리셋은 며칠 간격으로 일어났을까요? 일반·적립 리셋을 날짜별로 찾아보고 한국 시간 기준 공지 시각과 관측 기록, 원문을 비교하세요.">
   <meta property="og:image" content="https://nlnh-ai.github.io/codex-reset-kr/assets/seoul-day.png">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://nlnh-ai.github.io/codex-reset-kr/history.html","name":"Codex 리셋 기록과 평균 주기 | 일반·적립 리셋 이력","description":"코덱스 특별 리셋을 날짜와 유형별로 찾아보세요. 한국 시간 기준 리셋 간격, 일반 리셋과 적립 리셋 횟수, 관측 기록과 원문을 제공합니다.","inLanguage":"ko-KR","isPartOf":{"@type":"WebSite","name":"Codex Reset KR","url":"https://nlnh-ai.github.io/codex-reset-kr/"},"mainEntity":{"@type":"Dataset","name":"Codex 특별 리셋 기록","description":"2025-09-17부터 2026-12-28까지 일반 리셋 70회, 적립 리셋 11회가 기록됐습니다. 평균 간격은 5.8일이며 다음 리셋을 예측하는 수치는 아닙니다.","temporalCoverage":"2025-09-17/2026-12-28","isBasedOn":"https://codex-resets.com/ko","distribution":{"@type":"DataDownload","contentUrl":"https://nlnh-ai.github.io/codex-reset-kr/resets.json","encodingFormat":"application/json"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://nlnh-ai.github.io/codex-reset-kr/history.html","name":"코덱스 리셋 기록과 평균 간격 | Codex Reset KR","description":"지난 Codex 리셋은 며칠 간격으로 일어났을까요? 일반·적립 리셋을 날짜별로 찾아보고 한국 시간 기준 공지 시각과 관측 기록, 원문을 비교하세요.","inLanguage":"ko-KR","isPartOf":{"@type":"WebSite","name":"Codex Reset KR","url":"https://nlnh-ai.github.io/codex-reset-kr/"},"mainEntity":{"@type":"Dataset","name":"Codex 특별 리셋 기록","description":"2025-09-17부터 2026-12-28까지 일반 리셋 70회, 적립 리셋 11회가 기록됐습니다. 평균 간격은 5.8일이며 다음 리셋을 예측하는 수치는 아닙니다.","temporalCoverage":"2025-09-17/2026-12-28","isBasedOn":"https://codex-resets.com/ko","distribution":{"@type":"DataDownload","contentUrl":"https://nlnh-ai.github.io/codex-reset-kr/resets.json","encodingFormat":"application/json"}}}</script>
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
   <script>
@@ -67,10 +67,10 @@
         <div class="hero">
           <div class="landscape"></div>
           <div class="hero-copy">
-            <h1 id="lastReset">
+            <div id="lastReset">
               <span class="signal"></span><span>마지막 Codex 리셋<span id="since" hidden> 이후</span></span><span class="badge banked" id="bankedNote" hidden>적립 리셋</span>
-            </h1>
-            <div id="timer" role="timer" aria-live="off"></div>
+            </div>
+            <div id="timer" role="timer" aria-live="off" data-nosnippet></div>
             <div class="last-date">
               <span><i data-icon="CalendarDays"></i><time id="latestTime"></time></span>
               <button id="swapZone"><span>티보 시간</span><i data-icon="ArrowLeftRight"></i></button>
