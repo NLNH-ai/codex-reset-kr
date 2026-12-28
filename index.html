@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <title>Codex 리셋 시간과 최신 공지 | 코덱스 리셋 KR</title>
+  <meta name="description" content="마지막 Codex 사용 한도 리셋은 언제였을까요? 한국 시간 기준 최신 리셋 시각과 티보의 글, 누적 횟수와 리셋 캘린더를 확인하세요.">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+  <link rel="canonical" href="https://nlnh-ai.github.io/codex-reset-kr/">
+  <link rel="alternate" type="application/rss+xml" title="Codex 리셋 소식" href="./feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="Codex Reset KR">
+  <meta property="og:url" content="https://nlnh-ai.github.io/codex-reset-kr/">
+  <meta property="og:title" content="Codex 리셋 시간과 최신 공지 | 코덱스 리셋 KR">
+  <meta property="og:description" content="마지막 Codex 사용 한도 리셋은 언제였을까요? 한국 시간 기준 최신 리셋 시각과 티보의 글, 누적 횟수와 리셋 캘린더를 확인하세요.">
+  <meta property="og:image" content="https://nlnh-ai.github.io/codex-reset-kr/assets/seoul-day.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://nlnh-ai.github.io/codex-reset-kr/","name":"Codex 리셋 시간과 최신 공지 | 코덱스 리셋 KR","description":"마지막 Codex 사용 한도 리셋은 언제였을까요? 한국 시간 기준 최신 리셋 시각과 티보의 글, 누적 횟수와 리셋 캘린더를 확인하세요.","inLanguage":"ko-KR","isPartOf":{"@type":"WebSite","name":"Codex Reset KR","url":"https://nlnh-ai.github.io/codex-reset-kr/"}}</script>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script>
+    try {
+      if (localStorage.getItem('reset-kr.theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <script defer src="./dashboard.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="header">
+    <div class="wrap topbar">
+      <a href="./" class="brand" aria-label="Codex Reset KR 홈">
+        <img src="./assets/mark.svg" width="40" height="40" alt="">
+        Codex Reset<span>KR</span>
+      </a>
+      <nav aria-label="주 메뉴">
+        <a href="./" data-view="overview" aria-current="page">대시보드</a>
+        <a href="./history.html" data-view="history">리셋 기록</a>
+        <a href="./faq.html" data-view="faq">자주 묻는 질문</a>
+      </nav>
+      <div class="tools">
+        <label class="select zone">
+          <i data-icon="Globe"></i><span id="zoneName">한국 시간</span><span id="zoneShort">KST</span>
+          <i data-icon="ChevronDown"></i>
+          <select id="zone" aria-label="표시 시간대">
+            <option value="KST">한국 시간 (KST)</option>
+            <option value="PT">티보 시간 · 미국 서부 (PT)</option>
+            <option value="UTC">협정 세계시 (UTC)</option>
+          </select>
+        </label>
+        <span class="rule"></span>
+        <button id="theme" class="round" aria-label="다크 모드로 전환"><i data-icon="Moon"></i></button>
+        <button id="alerts" class="primary"><i data-icon="Bell"></i><span>알림 받기</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <noscript><link rel="stylesheet" href="./static.css"></noscript>
+    <div id="connection" role="status" hidden>
+      <span></span><button class="retry">다시 시도</button>
+    </div>
+    <div id="overview" class="view">
+      <section class="card summary" aria-labelledby="lastReset">
+        <div class="hero">
+          <div class="landscape"></div>
+          <div class="hero-copy">
+            <h1 id="lastReset">
+              <span class="signal"></span><span>마지막 Codex 리셋<span id="since" hidden> 이후</span></span><span class="badge banked" id="bankedNote" hidden>적립 리셋</span>
+            </h1>
+            <div id="timer" role="timer" aria-live="off">일반 리셋 공지</div>
+            <div class="last-date">
+              <span><i data-icon="CalendarDays"></i><time id="latestTime" datetime="2026-12-28T00:04:56.000Z">2026년 12월 28일 (월) 09:04 KST</time></span>
+              <button id="swapZone"><span>티보 시간</span><i data-icon="ArrowLeftRight"></i></button>
+            </div>
+          </div>
+        </div>
+        <article class="tweet" id="featuredTweet" aria-label="티보의 최신 리셋 트윗">
+          <a class="avatar" href="https://x.com/thsottiaux" target="_blank" rel="noopener noreferrer" aria-label="티보 X 프로필">
+            <span aria-hidden="true">T</span>
+            <img src="https://codex-resets.com/thsottiaux-avatar.jpg" referrerpolicy="no-referrer" alt="">
+          </a>
+          <div class="author">
+            <a href="https://x.com/thsottiaux" target="_blank" rel="noopener noreferrer"><strong>Tibo</strong> @thsottiaux</a>
+            <time>2026년 12월 28일 (월) 09:04 KST</time>
+          </div>
+          <a id="latestSource" href="https://x.com/thsottiaux/status/2137338978378641753" class="on-x" target="_blank" rel="noopener noreferrer" aria-label="X에서 최신 트윗 보기">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+              <path fill-rule="evenodd" d="M2 2h6.1l5.3 7.2L19.6 2H22l-7.5 8.7L22.7 22h-6.1l-5.9-8.1L3.6 22H1.2l8.4-9.6L2 2Zm3.5 1.8 12 16.4h1.8L7.2 3.8Z"/>
+            </svg><span>에서 보기</span><i data-icon="ArrowUpRight"></i>
+          </a>
+          <div class="tweet-copy collapsed">
+            <blockquote class="tweet-body" id="tweetBody" lang="ko" translate="no" aria-live="polite" aria-atomic="true">오늘 오후 4시(미국 서부 시간)에 뭔가를 눌렀어요. 다들 눈치채기까지는 10~15분 정도 걸려요.</blockquote>
+            <div class="tweet-actions">
+              <button class="expand" aria-controls="tweetBody" aria-expanded="false" hidden>펼쳐 보기</button>
+              <button id="togglePost" aria-controls="tweetBody" hidden><i data-icon="Languages"></i><span>원문 보기</span></button>
+              <span id="watchState" hidden></span>
+            </div>
+          </div>
+        </article>
+        <dl id="stats"><div><dt>누적 리셋</dt><dd>81회</dd></div><div><dt>평균 리셋 간격</dt><dd>5.8일</dd></div><div><dt>최장 리셋 간격</dt><dd>67.7일</dd></div><div><dt>2026-12 리셋</dt><dd>7회</dd></div></dl>
+      </section>
+      <section class="card activity" aria-labelledby="calendarTitle">
+        <div class="section-head">
+          <h2 id="calendarTitle">리셋 캘린더<button class="info" id="calendarInfo" aria-label="캘린더와 통계 집계 기준"><i data-icon="Info"></i></button></h2>
+          <div class="legend">
+            <span><b class="regular"></b>일반 리셋</span>
+            <span><b class="banked"></b>적립 리셋</span>
+            <span><b></b>리셋 없음</span>
+          </div>
+          <div class="calendar-tools">
+            <div id="slide" hidden>
+              <button id="older" aria-label="이전 날짜 보기"><i data-icon="ChevronLeft"></i></button>
+              <button id="later" aria-label="다음 날짜 보기"><i data-icon="ChevronRight"></i></button>
+            </div>
+            <label class="select outlined">
+              <span id="periodName">최근 1년</span><i data-icon="ChevronDown"></i>
+              <select id="period" aria-label="캘린더 기간"></select>
+            </label>
+          </div>
+        </div>
+        <div class="heatmap">
+          <div class="weekdays" aria-hidden="true"><span>월</span><span>수</span><span>금</span></div>
+          <div class="calendar-scroll" role="group" aria-label="리셋 캘린더. 방향키로 기록 간 이동, 엔터로 상세 보기">
+            <div id="calendar"></div>
+          </div>
+        </div>
+      </section>
+      <div class="lower">
+        <section class="card recent">
+          <div class="section-head">
+            <h2>최근 리셋 기록</h2>
+            <a class="more" href="./history.html">전체 보기<i data-icon="ChevronRight"></i></a>
+          </div>
+          <div id="recentList"><a class="record" id="reset-2137338978378641753" href="https://x.com/thsottiaux/status/2137338978378641753"><time datetime="2026-12-28T00:04:56.000Z">2026-12-28 09:04 KST</time>
+    <span class="badge regular">일반 리셋</span><span>↗</span></a>
+<a class="record" id="reset-2136995593327456383" href="https://x.com/thsottiaux/status/2136995593327456383"><time datetime="2026-12-27T01:20:27.000Z">2026-12-27 10:20 KST</time>
+    <span class="badge regular">일반 리셋</span><span>↗</span></a>
+<a class="record" id="reset-2136595292728484104" href="https://x.com/thsottiaux/status/2136595292728484104"><time datetime="2026-12-25T22:49:48.000Z">2026-12-26 07:49 KST</time>
+    <span class="badge regular">일반 리셋</span><span>↗</span></a>
+<a class="record" id="reset-2134413765903069224" href="https://x.com/thsottiaux/status/2134413765903069224"><time datetime="2026-12-19T22:21:11.000Z">2026-12-20 07:21 KST</time>
+    <span class="badge regular">일반 리셋</span><span>↗</span></a>
+<a class="record" id="reset-2131602423676641488" href="https://x.com/thsottiaux/status/2131602423676641488"><time datetime="2026-12-12T04:09:55.000Z">2026-12-12 13:09 KST</time>
+    <span class="badge regular">일반 리셋</span><span>↗</span></a></div>
+        </section>
+        <section class="card chart-card">
+          <div class="section-head">
+            <h2>리셋 분포</h2>
+            <div id="modes" class="segment" role="group" aria-label="리셋 분포 기준">
+              <button data-mode="weekday" aria-pressed="true">요일별</button>
+              <button data-mode="hour" aria-pressed="false">시간대별</button>
+            </div>
+          </div>
+          <div id="chart"></div>
+          <p id="chartNote"></p>
+        </section>
+      </div>
+    </div>
+    <section id="history" class="view" hidden>
+      <div class="title-row"><h1>Codex 리셋 기록</h1><span id="resultCount" aria-live="polite"></span></div>
+      <p id="historySummary"></p>
+      <div class="card archive">
+        <div class="filters">
+          <div class="segment" id="types" role="group" aria-label="리셋 유형">
+            <button data-type="" aria-pressed="true">전체</button>
+            <button data-type="regular" aria-pressed="false">일반 리셋</button>
+            <button data-type="banked" aria-pressed="false">적립 리셋</button>
+          </div>
+          <div class="search-tools">
+            <label class="search"><i data-icon="Search"></i>
+              <input type="search" id="query" placeholder="날짜, 내용 검색" aria-label="날짜, 내용 검색">
+            </label>
+            <label class="select outlined">
+              <span id="monthName">전체 기간</span><i data-icon="ChevronDown"></i>
+              <select id="month" aria-label="기록 월 선택"></select>
+            </label>
+          </div>
+        </div>
+        <div id="results"></div>
+        <div id="pagination"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div>
+      <span>데이터 출처 <a href="https://codex-resets.com/ko" target="_blank" rel="noopener noreferrer">Codex Resets<i data-icon="ArrowUpRight"></i></a></span>
+      <span>OpenAI와 제휴 관계가 없는 비공식 서비스입니다.</span>
+    </div>
+    <button class="retry" id="sync"><i data-icon="RefreshCw"></i><span>2026년 12월 28일 (월) 14:48 KST 기준</span><span class="sr">기록 새로고침</span></button>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialogTitle">
+    <div class="dialog-head">
+      <h2 id="dialogTitle"></h2>
+      <button id="close" class="round" aria-label="닫기" autofocus><i data-icon="X"></i></button>
+    </div>
+    <div id="dialogBody"></div>
+  </dialog>
+  <div id="hint" role="tooltip" hidden></div>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

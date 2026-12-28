@@ -1,0 +1,655 @@
+{
+  "source": "https://codex-resets.com/ko",
+  "generated": "2026-12-28T05:48:59.923Z",
+  "timezone": "Asia/Seoul",
+  "events": [
+    {
+      "time": "2026-12-28T00:04:56.000Z",
+      "label": "2026년 12월 28일 (월) 09:04 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "리셋 반영까지 10~15분 정도 걸립니다.",
+      "url": "https://x.com/thsottiaux/status/2137338978378641753"
+    },
+    {
+      "time": "2026-12-27T01:20:27.000Z",
+      "label": "2026년 12월 27일 (일) 10:20 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "지연됐던 리셋 처리 완료",
+      "url": "https://x.com/thsottiaux/status/2136995593327456383"
+    },
+    {
+      "time": "2026-12-25T22:49:48.000Z",
+      "label": "2026년 12월 26일 (토) 07:49 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "연휴 첫 리셋 적용 및 두 번째 리셋 예고",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104"
+    },
+    {
+      "time": "2026-12-19T22:21:11.000Z",
+      "label": "2026년 12월 20일 (일) 07:21 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "주말을 앞두고 사용 한도 100% 복구",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224"
+    },
+    {
+      "time": "2026-12-12T04:09:55.000Z",
+      "label": "2026년 12월 12일 (토) 13:09 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "GPT-6.3 Astra 출시 기념 리셋",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488"
+    },
+    {
+      "time": "2026-12-03T07:47:17.000Z",
+      "label": "2026년 12월 3일 (목) 16:47 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "Codex 리셋 적용 완료 확인",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043"
+    },
+    {
+      "time": "2026-12-02T04:44:12.000Z",
+      "label": "2026년 12월 2일 (수) 13:44 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "리셋 적용 완료 및 다음 날 추가 리셋 예고",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572"
+    },
+    {
+      "time": "2026-11-26T07:26:16.000Z",
+      "label": "2026년 11월 26일 (목) 16:26 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "적립 리셋 활성화",
+      "url": "https://x.com/thsottiaux/status/2125853628250599730"
+    },
+    {
+      "time": "2026-11-24T18:43:21.000Z",
+      "label": "2026년 11월 25일 (수) 03:43 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "ChatGPT Business 팀에 적립 리셋 제공",
+      "url": "https://x.com/thsottiaux/status/2125299248782778588"
+    },
+    {
+      "time": "2026-11-12T21:59:39.000Z",
+      "label": "2026년 11월 13일 (금) 06:59 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "계정별 적립 리셋 순차 적용 안내",
+      "url": "https://x.com/thsottiaux/status/2120999993079451919"
+    },
+    {
+      "time": "2026-11-01T23:27:20.000Z",
+      "label": "2026년 11월 2일 (월) 08:27 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "28일 챌린지 마지막 적립분 지급",
+      "url": "https://x.com/thsottiaux/status/2117035794678546764"
+    },
+    {
+      "time": "2026-11-01T00:43:20.000Z",
+      "label": "2026년 11월 1일 (일) 09:43 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "28일 챌린지 첫 번째 적립분 지급",
+      "url": "https://x.com/thsottiaux/status/2116692529970311254"
+    },
+    {
+      "time": "2026-10-28T06:29:38.000Z",
+      "label": "2026년 10월 28일 (수) 15:29 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "리셋 완료 및 후속 소식 예고",
+      "url": "https://x.com/thsottiaux/status/2115330127886463244"
+    },
+    {
+      "time": "2026-10-26T07:00:00.000Z",
+      "label": "2026년 10월 26일 (월) 16:00 KST",
+      "type": "regular",
+      "observed": true,
+      "summary": "Codex 사용 한도 초기화 관측",
+      "url": "https://x.com/thsottiaux/status/2114588174249071102"
+    },
+    {
+      "time": "2026-10-25T06:06:16.000Z",
+      "label": "2026년 10월 25일 (일) 15:06 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "전체 계정에 리셋 반영 완료",
+      "url": "https://x.com/thsottiaux/status/2114237083652882932"
+    },
+    {
+      "time": "2026-10-23T17:00:00.000Z",
+      "label": "2026년 10월 24일 (토) 02:00 KST",
+      "type": "regular",
+      "observed": true,
+      "summary": "Codex 사용 한도 초기화 관측",
+      "url": "https://x.com/thsottiaux/status/2113492502355562875"
+    },
+    {
+      "time": "2026-10-22T17:00:00.000Z",
+      "label": "2026년 10월 23일 (금) 02:00 KST",
+      "type": "regular",
+      "observed": true,
+      "summary": "Codex 사용 한도 초기화 관측",
+      "url": "https://x.com/thsottiaux/status/2113162413008884099"
+    },
+    {
+      "time": "2026-10-20T06:33:48.000Z",
+      "label": "2026년 10월 20일 (화) 15:33 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "28일 챌린지 15일 차 리셋",
+      "url": "https://x.com/thsottiaux/status/2112432076767289678"
+    },
+    {
+      "time": "2026-10-17T21:12:21.000Z",
+      "label": "2026년 10월 18일 (일) 06:12 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "주말 리셋 완료",
+      "url": "https://x.com/thsottiaux/status/2111566005684289735"
+    },
+    {
+      "time": "2026-10-15T06:28:13.000Z",
+      "label": "2026년 10월 15일 (목) 15:28 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용 한도 초기화 완료 안내",
+      "url": "https://x.com/thsottiaux/status/2110618732666257557"
+    },
+    {
+      "time": "2026-10-13T05:06:06.000Z",
+      "label": "2026년 10월 13일 (화) 14:06 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "추가 리셋 적용 완료",
+      "url": "https://x.com/thsottiaux/status/2109873287853707513"
+    },
+    {
+      "time": "2026-10-11T04:01:09.000Z",
+      "label": "2026년 10월 11일 (일) 13:01 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "계정별 리셋 반영 완료",
+      "url": "https://x.com/thsottiaux/status/2109132167112782291"
+    },
+    {
+      "time": "2026-10-08T03:44:55.000Z",
+      "label": "2026년 10월 8일 (목) 12:44 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "전체 계정의 적립 리셋 적용 확인",
+      "url": "https://x.com/thsottiaux/status/2108040921044639779"
+    },
+    {
+      "time": "2026-10-07T03:35:09.000Z",
+      "label": "2026년 10월 7일 (수) 12:35 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "커뮤니티 투표에 따른 리셋",
+      "url": "https://x.com/thsottiaux/status/2107676072871600470"
+    },
+    {
+      "time": "2026-10-02T21:18:48.000Z",
+      "label": "2026년 10월 3일 (토) 06:18 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "전체 리셋 반영 완료",
+      "url": "https://x.com/thsottiaux/status/2106131810921136451"
+    },
+    {
+      "time": "2026-09-29T19:00:00.000Z",
+      "label": "2026년 9월 30일 (수) 04:00 KST",
+      "type": "banked",
+      "observed": true,
+      "summary": "적립 리셋 관측",
+      "url": "https://x.com/thsottiaux/status/2105120226027450685"
+    },
+    {
+      "time": "2026-09-26T18:17:54.000Z",
+      "label": "2026년 9월 27일 (일) 03:17 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "주말 리셋 전체 적용 완료",
+      "url": "https://x.com/thsottiaux/status/2103911959544610829"
+    },
+    {
+      "time": "2026-09-22T18:23:37.000Z",
+      "label": "2026년 9월 23일 (수) 03:23 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "Sol·Luna 출시와 함께 유료 플랜에 적립 리셋 제공",
+      "url": "https://x.com/thsottiaux/status/2102463847714247142"
+    },
+    {
+      "time": "2026-09-12T08:09:17.000Z",
+      "label": "2026년 9월 12일 (토) 17:09 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "리셋 순차 적용 완료",
+      "url": "https://x.com/thsottiaux/status/2098685367058612394"
+    },
+    {
+      "time": "2026-09-08T01:56:57.501Z",
+      "label": "2026년 9월 8일 (화) 10:56 KST",
+      "type": "regular",
+      "observed": true,
+      "summary": "Astra 출시 이후 추가 리셋 관측",
+      "url": "https://x.com/thsottiaux/status/2097174560412246215"
+    },
+    {
+      "time": "2026-09-05T00:39:25.000Z",
+      "label": "2026년 9월 5일 (토) 09:39 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "Astra 출시 기념 유료 플랜 적립 리셋",
+      "url": "https://x.com/thsottiaux/status/2096035437299237298"
+    },
+    {
+      "time": "2026-09-03T23:12:09.000Z",
+      "label": "2026년 9월 4일 (금) 08:12 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "Astra 이용 대기일에 따른 리셋 적립 안내",
+      "url": "https://x.com/thsottiaux/status/2095651088502591861"
+    },
+    {
+      "time": "2026-08-31T02:29:25.000Z",
+      "label": "2026년 8월 31일 (월) 11:29 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "활성 사용자 2,500만 명 기념 리셋",
+      "url": "https://x.com/thsottiaux/status/2094251180121854309"
+    },
+    {
+      "time": "2026-08-29T20:43:34.000Z",
+      "label": "2026년 8월 30일 (일) 05:43 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용량 집계 개선 및 유료 플랜 리셋",
+      "url": "https://x.com/thsottiaux/status/2093801758665715784"
+    },
+    {
+      "time": "2026-08-27T16:35:05.000Z",
+      "label": "2026년 8월 28일 (금) 01:35 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "ChatGPT Work·Codex 사용 한도 초기화",
+      "url": "https://x.com/thsottiaux/status/2093014447833116908"
+    },
+    {
+      "time": "2026-08-25T14:30:00.000Z",
+      "label": "2026년 8월 25일 (화) 23:30 KST",
+      "type": "regular",
+      "observed": true,
+      "summary": "추가 리셋 관측",
+      "url": "https://x.com/thsottiaux/status/2092311059197808936"
+    },
+    {
+      "time": "2026-08-24T00:46:51.000Z",
+      "label": "2026년 8월 24일 (월) 09:46 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용량 문제 개선 후 리셋 반영 완료",
+      "url": "https://x.com/thsottiaux/status/2091688655828246890"
+    },
+    {
+      "time": "2026-08-21T11:43:19.000Z",
+      "label": "2026년 8월 21일 (금) 20:43 KST",
+      "type": "banked",
+      "observed": false,
+      "summary": "활성 사용자 2,000만 명 기념 적립 리셋",
+      "url": "https://x.com/thsottiaux/status/2090766694897619318"
+    },
+    {
+      "time": "2026-08-13T01:01:37.000Z",
+      "label": "2026년 8월 13일 (목) 10:01 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "활성 사용자 1,500만 명 기념 리셋",
+      "url": "https://x.com/thsottiaux/status/2087706104814023111"
+    },
+    {
+      "time": "2026-08-11T00:27:44.000Z",
+      "label": "2026년 8월 11일 (화) 09:27 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "리셋 적용 완료",
+      "url": "https://x.com/thsottiaux/status/2086972802457063486"
+    },
+    {
+      "time": "2026-08-08T20:29:22.000Z",
+      "label": "2026년 8월 9일 (일) 05:29 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "GPT-5.6 Sol 기념 유료 플랜 리셋",
+      "url": "https://x.com/thsottiaux/status/2086188036493344823"
+    },
+    {
+      "time": "2026-08-01T03:32:37.000Z",
+      "label": "2026년 8월 1일 (토) 12:32 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "Codex·ChatGPT Work 주말 리셋",
+      "url": "https://x.com/thsottiaux/status/2083395449814229287"
+    },
+    {
+      "time": "2026-07-29T04:09:02.000Z",
+      "label": "2026년 7월 29일 (수) 13:09 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "Sol 사용량 안내 및 한도 초기화",
+      "url": "https://x.com/thsottiaux/status/2082317452755751098"
+    },
+    {
+      "time": "2026-07-28T03:09:23.000Z",
+      "label": "2026년 7월 28일 (화) 12:09 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "유료 사용자 전체 리셋",
+      "url": "https://x.com/thsottiaux/status/2081940052154933696"
+    },
+    {
+      "time": "2026-07-25T19:17:12.000Z",
+      "label": "2026년 7월 26일 (일) 04:17 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "서비스 장애 복구 후 전체 리셋",
+      "url": "https://x.com/thsottiaux/status/2081096447718723984"
+    },
+    {
+      "time": "2026-07-21T16:47:15.000Z",
+      "label": "2026년 7월 22일 (수) 01:47 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "활성 사용자 1,000만 명 기념 리셋",
+      "url": "https://x.com/thsottiaux/status/2079609157934886975"
+    },
+    {
+      "time": "2026-07-18T03:28:22.000Z",
+      "label": "2026년 7월 18일 (토) 12:28 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "유료 사용자 주말 리셋",
+      "url": "https://x.com/thsottiaux/status/2078320950488297917"
+    },
+    {
+      "time": "2026-07-16T04:14:09.000Z",
+      "label": "2026년 7월 16일 (목) 13:14 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "활성 사용자 900만 명 기념 주간 한도 복구",
+      "url": "https://x.com/thsottiaux/status/2077607697487188198"
+    },
+    {
+      "time": "2026-07-14T19:34:54.000Z",
+      "label": "2026년 7월 15일 (수) 04:34 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "활성 사용자 800만 명 기념 리셋",
+      "url": "https://x.com/thsottiaux/status/2077114635308986427"
+    },
+    {
+      "time": "2026-07-13T18:29:31.000Z",
+      "label": "2026년 7월 14일 (화) 03:29 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "활성 사용자 700만 명 기념 리셋",
+      "url": "https://x.com/thsottiaux/status/2076735790567338203"
+    },
+    {
+      "time": "2026-07-12T21:28:59.000Z",
+      "label": "2026년 7월 13일 (월) 06:28 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용자 50만 명 대상 리셋",
+      "url": "https://x.com/thsottiaux/status/2076418567143408112"
+    },
+    {
+      "time": "2026-07-11T05:54:25.000Z",
+      "label": "2026년 7월 11일 (토) 14:54 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "전체 사용자 대상 순차 리셋",
+      "url": "https://x.com/thsottiaux/status/2075820987833274448"
+    },
+    {
+      "time": "2026-07-10T17:59:43.000Z",
+      "label": "2026년 7월 11일 (토) 02:59 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용 한도 초기화 및 당일 추가 리셋 예고",
+      "url": "https://x.com/thsottiaux/status/2075641131002700120"
+    },
+    {
+      "time": "2026-07-09T21:24:11.000Z",
+      "label": "2026년 7월 10일 (금) 06:24 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "ChatGPT Work·Codex 전체 리셋",
+      "url": "https://x.com/thsottiaux/status/2075330198887940337"
+    },
+    {
+      "time": "2026-06-29T23:39:41.000Z",
+      "label": "2026년 6월 30일 (화) 08:39 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용량 조사 후 한도 복구 및 추가 적립 안내",
+      "url": "https://x.com/thsottiaux/status/2071740419030053227"
+    },
+    {
+      "time": "2026-06-28T23:54:07.000Z",
+      "label": "2026년 6월 29일 (월) 08:54 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용량 조사 중 전체 한도 초기화",
+      "url": "https://x.com/thsottiaux/status/2071381664853319742"
+    },
+    {
+      "time": "2026-06-26T23:39:48.000Z",
+      "label": "2026년 6월 27일 (토) 08:39 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용량 문제 대응을 위한 리셋",
+      "url": "https://x.com/thsottiaux/status/2070653282440405046"
+    },
+    {
+      "time": "2026-06-18T00:10:10.000Z",
+      "label": "2026년 6월 18일 (목) 09:10 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "전체 한도 초기화와 적립 리셋 동시 제공",
+      "url": "https://x.com/thsottiaux/status/2067399435009622521"
+    },
+    {
+      "time": "2026-06-04T00:25:58.000Z",
+      "label": "2026년 6월 4일 (목) 09:25 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "서비스 안정성 문제로 유료 플랜 리셋",
+      "url": "https://x.com/thsottiaux/status/2062329981548802523"
+    },
+    {
+      "time": "2026-05-31T15:25:06.000Z",
+      "label": "2026년 6월 1일 (월) 00:25 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "유료 플랜의 주간·시간 한도 복구",
+      "url": "https://x.com/thsottiaux/status/2061106703446450392"
+    },
+    {
+      "time": "2026-05-23T20:14:35.000Z",
+      "label": "2026년 5월 24일 (일) 05:14 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "장시간 세션의 캐시 문제 해결 후 리셋",
+      "url": "https://x.com/thsottiaux/status/2058280452851638313"
+    },
+    {
+      "time": "2026-05-16T17:51:03.000Z",
+      "label": "2026년 5월 17일 (일) 02:51 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "모든 유료 플랜의 사용 한도 초기화",
+      "url": "https://x.com/thsottiaux/status/2055707616605835333"
+    },
+    {
+      "time": "2026-04-28T05:28:43.000Z",
+      "label": "2026년 4월 28일 (화) 14:28 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "GPT-5.5 이용을 위한 유료 플랜 리셋",
+      "url": "https://x.com/thsottiaux/status/2048997818673537399"
+    },
+    {
+      "time": "2026-04-20T23:15:21.000Z",
+      "label": "2026년 4월 21일 (화) 08:15 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "서비스 장애 완화 후 리셋 예고",
+      "url": "https://x.com/thsottiaux/status/2046367145588916687"
+    },
+    {
+      "time": "2026-04-17T00:58:21.000Z",
+      "label": "2026년 4월 17일 (금) 09:58 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "Codex 출시 1주년 기념 전체 리셋",
+      "url": "https://x.com/thsottiaux/status/2044943514832871564"
+    },
+    {
+      "time": "2026-04-09T17:51:28.000Z",
+      "label": "2026년 4월 10일 (금) 02:51 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "신규 요금제 출시 기념 리셋",
+      "url": "https://x.com/thsottiaux/status/2042299371602264319"
+    },
+    {
+      "time": "2026-04-07T23:13:48.000Z",
+      "label": "2026년 4월 8일 (수) 08:13 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "주간 사용자 300만 명 기념 리셋",
+      "url": "https://x.com/thsottiaux/status/2041655710346572085"
+    },
+    {
+      "time": "2026-04-01T07:48:39.000Z",
+      "label": "2026년 4월 1일 (수) 16:48 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "한도 도달 사례 증가에 따른 선제적 리셋",
+      "url": "https://x.com/thsottiaux/status/2039248564967424483"
+    },
+    {
+      "time": "2026-03-27T01:52:28.000Z",
+      "label": "2026년 3월 27일 (금) 10:52 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "플러그인 출시 기념 전체 플랜 리셋",
+      "url": "https://x.com/thsottiaux/status/2037346989244096581"
+    },
+    {
+      "time": "2026-03-11T05:38:13.000Z",
+      "label": "2026년 3월 11일 (수) 14:38 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "서비스 안정화 후 리셋 시작",
+      "url": "https://x.com/thsottiaux/status/2031605592352313567"
+    },
+    {
+      "time": "2026-03-10T03:51:43.000Z",
+      "label": "2026년 3월 10일 (화) 12:51 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "서비스 복구에 따른 리셋 예고",
+      "url": "https://x.com/thsottiaux/status/2031216405266481489"
+    },
+    {
+      "time": "2026-03-08T02:42:13.000Z",
+      "label": "2026년 3월 8일 (일) 11:42 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용량 관련 제보에 따른 Plus·Pro 리셋",
+      "url": "https://x.com/thsottiaux/status/2030474136024400173"
+    },
+    {
+      "time": "2026-03-04T21:30:47.000Z",
+      "label": "2026년 3월 5일 (목) 06:30 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "프로모션 한도 적용 오류 수정 후 리셋",
+      "url": "https://x.com/thsottiaux/status/2029308599835738218"
+    },
+    {
+      "time": "2026-03-03T01:50:07.000Z",
+      "label": "2026년 3월 3일 (화) 10:50 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "요청 차단 문제 해결 후 리셋 안내",
+      "url": "https://x.com/thsottiaux/status/2028649088594436225"
+    },
+    {
+      "time": "2025-12-25T08:01:03.000Z",
+      "label": "2025년 12월 25일 (목) 17:01 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "연말 기념 사용 한도 리셋 및 확대",
+      "url": "https://x.com/thsottiaux/status/2004100061933064395"
+    },
+    {
+      "time": "2025-12-19T22:01:37.000Z",
+      "label": "2025년 12월 20일 (토) 07:01 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "사용량 집계 시스템 개편에 따른 리셋",
+      "url": "https://x.com/thsottiaux/status/2002137269134819610"
+    },
+    {
+      "time": "2025-12-17T02:18:14.000Z",
+      "label": "2025년 12월 17일 (수) 11:18 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "서비스 이용 불편에 따른 전체 리셋",
+      "url": "https://x.com/thsottiaux/status/2001114683047317723"
+    },
+    {
+      "time": "2025-12-02T22:49:02.000Z",
+      "label": "2025년 12월 3일 (수) 07:49 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "서비스 문제 완화를 위한 전체 리셋",
+      "url": "https://x.com/thsottiaux/status/1995988609896513743"
+    },
+    {
+      "time": "2025-11-22T23:13:56.000Z",
+      "label": "2025년 11월 23일 (일) 08:13 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "미국 지역 지연 현상 보상 리셋",
+      "url": "https://x.com/thsottiaux/status/1992370994028388670"
+    },
+    {
+      "time": "2025-11-05T20:19:29.000Z",
+      "label": "2025년 11월 6일 (목) 05:19 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "서비스 장애 복구 후 리셋",
+      "url": "https://x.com/thsottiaux/status/1986166501435711936"
+    },
+    {
+      "time": "2025-09-17T04:02:52.000Z",
+      "label": "2025년 9월 17일 (수) 13:02 KST",
+      "type": "regular",
+      "observed": false,
+      "summary": "GPT-5-Codex 이용 지연 보상 리셋",
+      "url": "https://x.com/thsottiaux/status/1968163721034994139"
+    }
+  ]
+}
