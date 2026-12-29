@@ -567,6 +567,7 @@ async function buildSearch(root, base, options2 = {}) {
     if (view !== "history") html = html.replace(/(<div class="title-row">)<h1>(.*?)<\/h1>/, "$1<div>$2</div>");
     if (view === "overview") {
       slots["last-date"] = types[latest.type] + (latest.observed ? " \uAD00\uCE21" : " \uACF5\uC9C0");
+      slots["dashboard-context"] = "\uAC1C\uC778\uBCC4 \uD55C\uB3C4 \uAC31\uC2E0\uACFC \uBCC4\uAC1C\uB85C \uACF5\uC9C0\uB418\uB294 \uCF54\uB371\uC2A4 \uD2B9\uBCC4 \uB9AC\uC14B\uC744 \uCD94\uC801\uD569\uB2C8\uB2E4. ";
       slots.timestamp = latest.label;
       slots.metrics = metrics.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join("");
       slots.recent = events.slice(0, 5).map((item) => record(item, false)).join("\n");
@@ -579,6 +580,7 @@ async function buildSearch(root, base, options2 = {}) {
       }
     } else if (view === "history") {
       slots.summary = historySummary(events);
+      slots["dashboard-link"] = ' <a href="./">\uCF54\uB371\uC2A4 \uB9AC\uC14B \uC2DC\uAC04\uACFC \uD2F0\uBCF4\uC758 \uCD5C\uC2E0 \uACF5\uC9C0 \uBCF4\uAE30</a>';
       slots.archive = events.map((item) => record(item, true)).join("\n");
     }
     const file = path || "index.html";
