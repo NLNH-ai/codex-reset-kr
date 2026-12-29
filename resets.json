@@ -1,8 +1,16 @@
 {
   "source": "https://codex-resets.com/ko",
-  "generated": "2026-12-28T05:48:59.923Z",
+  "generated": "2026-12-29T13:48:39.962Z",
   "timezone": "Asia/Seoul",
   "events": [
+    {
+      "time": "2026-12-29T00:00:00.000Z",
+      "label": "2026년 12월 29일 (화) 09:00 KST",
+      "type": "regular",
+      "observed": true,
+      "summary": "일반 리셋 관측",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999"
+    },
     {
       "time": "2026-12-28T00:04:56.000Z",
       "label": "2026년 12월 28일 (월) 09:04 KST",
