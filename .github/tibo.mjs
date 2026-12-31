@@ -296,6 +296,7 @@ var snapshot_default = {
 
 // src/summaries.json
 var summaries_default = {
+  "2138086935554113935": "\uD55C\uAD6D \uC2DC\uAC04 12\uC6D4 30\uC77C \uC624\uC804 11\uC2DC\uAE4C\uC9C0 \uC21C\uCC28 \uBC18\uC601 \uC608\uC815",
   "2137338978378641753": "\uB9AC\uC14B \uBC18\uC601\uAE4C\uC9C0 10~15\uBD84 \uC815\uB3C4 \uAC78\uB9BD\uB2C8\uB2E4.",
   "2136995593327456383": "\uC9C0\uC5F0\uB410\uB358 \uB9AC\uC14B \uCC98\uB9AC \uC644\uB8CC",
   "2136595292728484104": "\uC5F0\uD734 \uCCAB \uB9AC\uC14B \uC801\uC6A9 \uBC0F \uB450 \uBC88\uC9F8 \uB9AC\uC14B \uC608\uACE0",
@@ -586,7 +587,7 @@ async function buildSearch(root, base, options2 = {}) {
     const file = path || "index.html";
     const content = html.replace(/<!-- ([\w-]+) -->/g, (_, name) => slots[name] || "");
     const oldDate = oldMap.split("<loc>" + xml(base + path) + "</loc>")[1]?.match(/^<lastmod>([\d-]+)<\/lastmod>/)?.[1];
-    const stable = (value) => value.replace(/<span data-nosnippet>[^<]*<\/span>/g, "").replace(/"generated":"[^"]*"/g, "");
+    const stable = (value) => value.replaceAll("\r\n", "\n").replace(/<span data-nosnippet>[^<]*<\/span>/g, "").replace(/"generated":"[^"]*"/g, "");
     dates.push(oldDate && stable(await prior(file)) === stable(content) ? oldDate : (/* @__PURE__ */ new Date()).toISOString().slice(0, 10));
     await write(file, content);
   }
